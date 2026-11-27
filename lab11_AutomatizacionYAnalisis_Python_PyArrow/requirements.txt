@@ -1,0 +1,11 @@
+# Cliente de GCP para Bigquery
+google-cloud-Bigquery
+
+# Proceso de datos
+pandas
+numpy
+scikit-learn
+
+# Motor de alta velocidad, convierte de forma binaria Bigquery a Pandas
+pyarrow
+db-dtypes

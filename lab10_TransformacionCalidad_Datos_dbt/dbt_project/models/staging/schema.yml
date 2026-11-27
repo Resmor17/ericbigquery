@@ -1,0 +1,12 @@
+version: 2 
+sources: 
+  - name: bronze 
+    database: ericbigquery 
+    schema: lab10_bronze_dataset 
+    tables: 
+      - name: raw_orders 
+      - name: raw_customers
+
+# En dbt, declarar las fuentes mediante `sources` desvincula el código SQL de los nombres 
+# fijos de las bases de datos. Permite usar la función `source('bronze', 'raw_orders')` 
+# en lugar de *hardcodear* `ericbigquery.lab10_bronze_dataset.raw_orders`.

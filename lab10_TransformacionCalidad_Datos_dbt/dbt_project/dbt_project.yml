@@ -1,0 +1,32 @@
+# Archivo principal de configuración del proyecto dbt
+# Indica a dbt como compilar y ejecutar los modelos, tests, snapshots y seeds del proyecto.
+
+# Nombre del projecto (Solo minúsculas y guiones bajos)
+name: 'dbt_project'
+version: '1.0.0'
+
+# Asocia este proyecto con la conexión del profiles.yml (Trae las credenciales de profiles.yml)
+profile: 'dbt_project'
+
+# Esta configuración especifica dónde dbt debe buscar diferentes tipos de archivos.
+model-paths: ["models"] # Archivos sql de trasformación
+analysis-paths: ["analyses"] # 
+test-paths: ["tests"] # Pruebas personalizadas de sql
+seed-paths: ["seeds"] # Archivos csv que se pueden cargar en la base de datos como tablas
+macro-paths: ["macros"] # Funciones o plantillas jinja
+snapshot-paths: ["snapshots"]
+
+# Archivos y carpeas deben eliminarse con dbt clean
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+
+# Reglas arquitectura medallion. Le dice a dbt como y donde guardar el resultado de los códigos sql
+models: # A partir de aquí vas a definir reglas para la carpeta models
+  dbt_project: # Nombre del proyecto, indica que las reglas aplican a todos los modelos dentro de la carpeta models/dbt_project
+    staging: # Subcarpeta
+      +materialized: view # Indica que todos los modelos dentro de la carpeta models/dbt_project/staging se materializarán como vistas.
+    marts:
+      +materialized: table # Indica que todos los modelos dentro de la carpeta models/dbt_project/marts se materializarán como tablas.
+      +schema: lab10_gold_dataset # Redirige la creación de la tabla hacia Gold

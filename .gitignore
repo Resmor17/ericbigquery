@@ -11,3 +11,8 @@
 # OS Files
 .DS_Store
 Thumbs.db
+
+# Llave de lab 12
+lab12_PipelineCICD_Terraform_Github/sa-key.json
+*.tfstate*
+*.exe
