@@ -1,0 +1,16 @@
+version: 2 
+
+models: 
+  - name: fct_customer_orders 
+    columns: 
+      - name: customer_id 
+        tests: 
+        - unique 
+        - not_null 
+      - name: total_spent_amount
+        tests: 
+        - not_null
+
+# En dbt, declarar las fuentes mediante `sources` desvincula el código SQL de los nombres 
+# fijos de las bases de datos. Permite usar la función `source('bronze', 'raw_orders')` 
+# en lugar de *hardcodear* `ericbigquery.lab10_bronze_dataset.raw_orders`.

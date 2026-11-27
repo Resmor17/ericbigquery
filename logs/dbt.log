@@ -1,0 +1,104 @@
+[0m20:34:52.476251 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000193D65FFD10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000193D657F3E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000193D657F350>]}
+
+
+============================== 20:34:52.476251 | 4a6022a1-25d6-47f9-894d-6db7f19c08cd ==============================
+[0m20:34:52.476251 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m20:34:52.476251 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'target_path': 'None', 'version_check': 'True', 'printer_width': '80', 'write_json': 'True', 'introspect': 'True', 'log_cache_events': 'False', 'empty': 'None', 'cache_selected_only': 'False', 'fail_fast': 'False', 'debug': 'False', 'log_format': 'default', 'profiles_dir': 'C:\\Users\\xaja\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'indirect_selection': 'eager', 'hints_enabled': 'True', 'use_colors': 'True', 'use_experimental_parser': 'False', 'invocation_command': 'dbt debug', 'log_path': 'logs'}
+[0m20:34:52.476251 [debug] [MainThread]: Tracking: tracking
+[0m20:34:52.498099 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m20:34:52.498099 [info ] [MainThread]: python version: 3.12.10
+[0m20:34:52.498099 [info ] [MainThread]: python path: C:\ERMB\CursoGCP\ericbigquery\venv\Scripts\python.exe
+[0m20:34:52.498099 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m20:34:53.636021 [info ] [MainThread]: Using profiles dir at C:\Users\xaja\.dbt
+[0m20:34:53.636021 [info ] [MainThread]: Using profiles.yml file at C:\Users\xaja\.dbt\profiles.yml
+[0m20:34:53.636021 [info ] [MainThread]: Using dbt_project.yml file at C:\ERMB\CursoGCP\ericbigquery\dbt_project.yml
+[0m20:34:53.636021 [info ] [MainThread]: adapter type: bigquery
+[0m20:34:53.636021 [info ] [MainThread]: adapter version: 1.12.3
+[0m20:34:53.638026 [info ] [MainThread]: Configuration:
+[0m20:34:53.638026 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m20:34:53.638026 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m20:34:53.638532 [info ] [MainThread]: Required dependencies:
+[0m20:34:53.638532 [debug] [MainThread]: Executing "git --help"
+[0m20:34:53.665489 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:34:53.665489 [debug] [MainThread]: STDERR: "b''"
+[0m20:34:53.665489 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:34:53.665489 [info ] [MainThread]: Connection:
+[0m20:34:53.665489 [info ] [MainThread]:   method: oauth
+[0m20:34:53.665489 [info ] [MainThread]:   database: ericbigquery
+[0m20:34:53.665489 [info ] [MainThread]:   execution_project: ericbigquery
+[0m20:34:53.665489 [info ] [MainThread]:   schema: silver_dataset
+[0m20:34:53.665489 [info ] [MainThread]:   location: US
+[0m20:34:53.665489 [info ] [MainThread]:   priority: None
+[0m20:34:53.665489 [info ] [MainThread]:   maximum_bytes_billed: None
+[0m20:34:53.665489 [info ] [MainThread]:   reservation: None
+[0m20:34:53.665489 [info ] [MainThread]:   impersonate_service_account: None
+[0m20:34:53.665489 [info ] [MainThread]:   job_retry_deadline_seconds: None
+[0m20:34:53.665489 [info ] [MainThread]:   job_retries: 1
+[0m20:34:53.665489 [info ] [MainThread]:   job_creation_timeout_seconds: None
+[0m20:34:53.665489 [info ] [MainThread]:   job_execution_timeout_seconds: 300
+[0m20:34:53.665489 [info ] [MainThread]:   job_link_info_level_log: False
+[0m20:34:53.665489 [info ] [MainThread]:   timeout_seconds: 300
+[0m20:34:53.665489 [info ] [MainThread]:   client_id: None
+[0m20:34:53.665489 [info ] [MainThread]:   token_uri: None
+[0m20:34:53.665489 [info ] [MainThread]:   compute_region: None
+[0m20:34:53.665489 [info ] [MainThread]:   dataproc_cluster_name: None
+[0m20:34:53.665489 [info ] [MainThread]:   gcs_bucket: None
+[0m20:34:53.665489 [info ] [MainThread]:   dataproc_batch: None
+[0m20:34:53.665489 [info ] [MainThread]: Registered adapter: bigquery=1.12.3
+[0m20:34:54.059337 [debug] [MainThread]: Acquiring new bigquery connection 'debug'
+[0m20:34:54.061343 [debug] [MainThread]: On debug: select 1 as id
+[0m20:34:54.061343 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:34:56.059651 [debug] [MainThread]: BigQuery adapter: https://console.cloud.google.com/bigquery?project=ericbigquery&j=bq:US:7c8daba1-1945-470e-933f-3cbbbc60cb7b&page=queryresults
+[0m20:34:56.383463 [debug] [MainThread]: SQL status: OK in 0.318 seconds
+[0m20:34:56.736536 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m20:34:56.737536 [info ] [MainThread]: [31m1 check failed:[0m
+[0m20:34:56.737536 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\ERMB\CursoGCP\ericbigquery\dbt_project.yml> not found
+
+[0m20:34:56.738538 [debug] [MainThread]: Command `python -m dbt.cli.main debug` failed at 20:34:56.738538 after 4.41 seconds
+[0m20:34:56.738538 [debug] [MainThread]: Connection 'debug' was properly closed.
+[0m20:34:56.738538 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000193F9002F60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000193F9353290>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000193D6554260>]}
+[0m20:34:56.739536 [debug] [MainThread]: Flushing usage events
+[0m20:34:57.496604 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m20:05:23.048988 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000205473D2930>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000205440457F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002054737FD10>]}
+
+
+============================== 20:05:23.048988 | ea60fa7e-47d0-4e46-b090-086f2ced3a5b ==============================
+[0m20:05:23.048988 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m20:05:23.059328 [debug] [MainThread]: running dbt with arguments {'static_parser': 'True', 'no_print': 'None', 'version_check': 'True', 'target_path': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'write_json': 'True', 'empty': 'None', 'log_cache_events': 'False', 'introspect': 'True', 'cache_selected_only': 'False', 'log_format': 'default', 'debug': 'False', 'fail_fast': 'False', 'profiles_dir': 'C:\\Users\\xaja\\.dbt', 'send_anonymous_usage_stats': 'True', 'quiet': 'False', 'warn_error': 'None', 'partial_parse': 'True', 'use_colors': 'True', 'hints_enabled': 'True', 'invocation_command': 'dbt debug', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'logs'}
+[0m20:05:23.059328 [debug] [MainThread]: Tracking: tracking
+[0m20:05:23.071378 [info ] [MainThread]: dbt version: 1.13.0-b1
+[0m20:05:23.071378 [info ] [MainThread]: python version: 3.12.10
+[0m20:05:23.071378 [info ] [MainThread]: python path: C:\ERMB\CursoGCP\ericbigquery\venv\Scripts\python.exe
+[0m20:05:23.071378 [info ] [MainThread]: os info: Windows-11-10.0.26300-SP0
+[0m20:05:23.071378 [info ] [MainThread]: target not specified in profile 'dbt_project', using 'default'
+[0m20:05:23.071378 [info ] [MainThread]: Using profiles dir at C:\Users\xaja\.dbt
+[0m20:05:23.071378 [info ] [MainThread]: Using profiles.yml file at C:\Users\xaja\.dbt\profiles.yml
+[0m20:05:23.071378 [info ] [MainThread]: Using dbt_project.yml file at C:\ERMB\CursoGCP\ericbigquery\dbt_project.yml
+[0m20:05:23.071378 [info ] [MainThread]: Configuration:
+[0m20:05:23.071378 [info ] [MainThread]:   profiles.yml file [[31mERROR invalid[0m]
+[0m20:05:23.071378 [info ] [MainThread]:   dbt_project.yml file [[31mERROR not found[0m]
+[0m20:05:23.071378 [info ] [MainThread]: Required dependencies:
+[0m20:05:23.071378 [debug] [MainThread]: Executing "git --help"
+[0m20:05:23.103879 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   history    EXPERIMENTAL: Rewrite history\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Set `HEAD` or the index to a known state\n   switch     Switch branches\n   tag        Create, list, delete or verify tags\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:05:23.103879 [debug] [MainThread]: STDERR: "b''"
+[0m20:05:23.103879 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:05:23.103879 [info ] [MainThread]: Connection test skipped since no profile was found
+[0m20:05:23.115172 [info ] [MainThread]: [31m2 checks failed:[0m
+[0m20:05:23.115172 [info ] [MainThread]: Could not load dbt_project.yml
+Profile loading failed for the following reason:
+Runtime Error
+  The profile 'dbt_project' does not have a target named 'default'. The valid target names for this profile are:
+   - dev
+
+
+[0m20:05:23.115172 [info ] [MainThread]: Project loading failed for the following reason:
+ project path <C:\ERMB\CursoGCP\ericbigquery\dbt_project.yml> not found
+
+[0m20:05:23.116519 [debug] [MainThread]: Command `python -m dbt.cli.main debug` failed at 20:05:23.116519 after 0.17 seconds
+[0m20:05:23.116519 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020548DB1AF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000205490C7200>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020546F90260>]}
+[0m20:05:23.116519 [debug] [MainThread]: Flushing usage events
+[0m20:05:23.952625 [debug] [MainThread]: An error was encountered while trying to flush usage events

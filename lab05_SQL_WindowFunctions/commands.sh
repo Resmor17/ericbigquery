@@ -1,0 +1,6 @@
+# Generalmente va el GCLOUD STORAGE y luego el BQ LOAD, pero este comando 
+#   BQ LOAD es para cargar directamente desde un archivo local a Bigquery sin pasar por GCS.
+
+bq load --source_format=CSV --skip_leading_rows=1 lab05_dataset.ecommerce_sales ../data/sales.csv
+
+bq query --use_legacy_sql=false "SELECT customer_id, sum(amount) AS tot_spent FROM `lab05_dataset.ecommerce_sales` where sale_date = '2026-03-03' GROUP BY customer_id"
