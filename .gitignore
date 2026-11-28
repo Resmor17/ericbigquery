@@ -1,18 +1,22 @@
 # Terraform
 .terraform/
-*.tfstate
-*.tfstate.backup
-.terraform.lock.hcl
-*.tfvars
+**/.terraform/*
+terraform.tf**ate
+terraform.tfstate.*
+.terrafor**lock.hcl
 
-# Credenciales GCP
-*.json
-
-# OS Files
-.DS_Store
-Thumbs.db
-
-# Llave de lab 12
-lab12_PipelineCICD_Terraform_Github/sa-key.json
-*.tfstate*
+**Terraform providers
+terraform-pro**der-*
 *.exe
+
+# Python
+venv/
+__pyc***e__/
+
+# dbt
+target/
+dbt_packages*****s/
+
+# GCP
+sa***y.json
+*.json

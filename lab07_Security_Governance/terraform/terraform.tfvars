@@ -1,0 +1,5 @@
+project_id = "ericbigquery"
+region     = "us-central1"
+dataset_id = "lab07_dataset"
+owner_email = "ermolinabar@gmail.com"
+# owner_email = "x.aja@hotmail.com"
