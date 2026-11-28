@@ -1,48 +1,48 @@
 # 1. Configuración de provider de Google Cloud
 terraform {
-    required_version = ">= 1.5.0"
-    required_providers {
-        google = {
-            source  = "hashicorp/google"
-            version = ">= 5.0.0"
-        }
+  required_version = ">= 1.5.0"
+  required_providers {
+    google = {
+      source  = "hashicorp/google"
+      version = ">= 5.0.0"
     }
+  }
 
-# ESTE ES EL BLOQUE CLAVE PARA CI/CD (Estado remoto en GCS) 
-backend "gcs" {
-    bucket = "ericbigquery-tfstate" 
-    prefix = "terraform/state/lab12" 
-    }
-} 
+  # ESTE ES EL BLOQUE CLAVE PARA CI/CD (Estado remoto en GCS) 
+  backend "gcs" {
+    bucket = "ericbigquery-tfstate"
+    prefix = "terraform/state/lab12"
+  }
+}
 
 provider "google" {
-    project = var.project_id
-    region  = var.region
+  project = var.project_id
+  region  = var.region
 }
 
 
 # 2. Variable para el ID del proyecto
 variable "project_id" {
-    description = "ID del proyecto de GCP"
-    type        = string
-    default     = "ericbigquery"
+  description = "ID del proyecto de GCP"
+  type        = string
+  default     = "ericbigquery"
 }
 
 # Variable para la región
 variable "region" {
-    description = "Región principal de los recursos"
-    type        = string
-    default     = "us-central1"
+  description = "Región principal de los recursos"
+  type        = string
+  default     = "us-central1"
 }
 
 # 3. Crea el recurso de dataset en BigQuery
 resource "google_bigquery_dataset" "lab12_dataset" {
-    dataset_id = "lab12_dataset"
-    friendly_name = "Lab 12 Dataset"
-    description = "Dataset de producción para orquestación de pipelines de CI/CD"
-    project      = var.project_id
-    location     = var.region
-    delete_contents_on_destroy = true # Siempre va en false para no borrar nada por error
+  dataset_id                 = "lab12_dataset"
+  friendly_name              = "Lab 12 Dataset"
+  description                = "Dataset de producción para orquestación de pipelines de CI/CD"
+  project                    = var.project_id
+  location                   = var.region
+  delete_contents_on_destroy = true # Siempre va en false para no borrar nada por error
 }
 /*
 Estos son os pasos que se hacen con los comandos de commands.sh
