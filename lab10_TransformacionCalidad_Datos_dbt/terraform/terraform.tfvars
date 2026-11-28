@@ -1,0 +1,5 @@
+project_id        = "ericbigquery"
+region            = "us-central1"
+bronze_dataset_id = "lab10_bronze_dataset"
+silver_dataset_id = "lab10_silver_dataset"
+gold_dataset_id   = "lab10_gold_dataset"
