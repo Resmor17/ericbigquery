@@ -66,3 +66,9 @@ jobs:
       - name: Terraform Apply
         if: github.ref == 'refs/heads/master' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
         run: terraform apply -auto-approve
+
+      # 9. Ejecutar Pipeline de Datos (SQL en BigQuery)
+      - name: Run BigQuery Data Pipeline
+        if: github.ref == 'refs/heads/master' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        run: |
+          bq query --use_legacy_sql=false < lab12_PipelineCICD_Terraform_Github/sql/transform.sql
