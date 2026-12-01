@@ -59,7 +59,7 @@ jobs:
 
       # 7. Generar Plan de Ejecución (Solo se ejecuta en Pull Requests)
       - name: Terraform Plan
-        if: github.event_name == 'pull_request'
+        if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
         run: terraform plan -no-color
 
       # 8. Aplicar Cambios (Solo se ejecuta al hacer Push o Merge en 'main')
