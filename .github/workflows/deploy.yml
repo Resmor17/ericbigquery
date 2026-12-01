@@ -3,13 +3,13 @@ name: 'Terraform CI/CD Deploy'
 on:
   push:
     branches:
-      - main
+      - master
     paths:
       - 'lab12_PipelineCICD_Terraform_Github/terraform/**'
 
   pull_request:
     branches:
-      - main
+      - master
     paths:
       - 'lab12_PipelineCICD_Terraform_Github/terraform/**'
 
@@ -62,7 +62,7 @@ jobs:
         if: github.event_name == 'pull_request' || github.event_name == 'workflow_dispatch'
         run: terraform plan -no-color
 
-      # 8. Aplicar Cambios (Solo se ejecuta al hacer Push o Merge en 'main')
+      # 8. Aplicar Cambios (Solo se ejecuta al hacer Push o Merge en 'master')
       - name: Terraform Apply
-        if: github.ref == 'refs/heads/main' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
+        if: github.ref == 'refs/heads/master' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
         run: terraform apply -auto-approve
