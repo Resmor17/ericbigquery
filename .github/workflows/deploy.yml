@@ -71,4 +71,4 @@ jobs:
       - name: Run BigQuery Data Pipeline
         if: github.ref == 'refs/heads/master' && (github.event_name == 'push' || github.event_name == 'workflow_dispatch')
         run: |
-          bq query --use_legacy_sql=false < lab12_PipelineCICD_Terraform_Github/sql/transform.sql
+          bq query --use_legacy_sql=false < "${{ github.workspace }}/lab12_PipelineCICD_Terraform_Github/sql/transform.sql"
